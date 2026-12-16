@@ -1,0 +1,8 @@
+google-genai
+chromadb
+rank-bm25
+chainlit
+python-dotenv
+docx2txt
+pypdf
+tiktoken
